@@ -1,0 +1,12 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.example.wellpawapp">
+
+    <!-- Required for Google Play Billing -->
+    <uses-permission android:name="com.android.vending.BILLING" />
+
+    <application
+        android:label="wellpaw-app"
+        android:icon="@mipmap/ic_launcher">
+        <!-- Existing Flutter activity declarations stay here. -->
+    </application>
+</manifest>
